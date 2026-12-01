@@ -46,6 +46,7 @@ return {
         shiftwidth = 2,
         softtabstop = 2,
         expandtab = true,
+        jumpoptions = "view",
       },
       g = { -- vim.g.<key>
         -- configure global vim variables (vim.g)
